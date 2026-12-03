@@ -2,9 +2,9 @@
 
 <img src="./assets/header.svg" width="100%" alt="Animated northern landscape with aurora, snowy mountains and a castle" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=28&duration=3500&pause=900&color=C9A227&center=true&vCenter=true&width=700&lines=%E2%9A%94%EF%B8%8F+Hail%2C+traveler!+I'm+Juan+Manuel;%F0%9F%8F%B0+Architect+turned+AI+Engineer;%F0%9F%A4%96+Forging+multi-agent+systems;%F0%9F%93%9C+Seeking+my+first+AI+Engineering+quest" alt="Typing banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3500&pause=900&color=C9A227&center=true&vCenter=true&width=700&lines=%E2%9A%94%EF%B8%8F+Hail%2C+traveler!+I'm+Juan+Manuel;%F0%9F%8F%B0+Architect+turned+AI+Engineer;%F0%9F%A4%96+Forging+multi-agent+systems;%F0%9F%93%9C+Seeking+my+first+AI+Engineering+quest" alt="Typing banner" />
 
-*~ From raising real castles to forging digital agents ~*
+<i>~ From raising real castles to forging digital agents ~</i>
 
 </div>
 
