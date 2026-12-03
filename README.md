@@ -40,7 +40,6 @@ class Altairtm(Adventurer):
 | 🗡️ | **[agentic-engineering](https://github.com/Altairtm/agentic-engineering)** — a reusable, provider-agnostic multi-agent system (Claude, cloud or local open-source models) orchestrated with Python + GitHub Actions | ⚒️ In the forge |
 | 🎴 | **JaponESpecial** — a kanji-learning app built with Claude Code | ⚒️ In the forge |
 | 🃏 | **Mobile TCG** — a trading card game for iPhone with clans, races and dice | 🧪 Playable prototype |
-| 🏆 | **Epic AI MegaJam 2026** — led a party of 4 building a game in Unreal (UEFN) with AI agents | ✅ Completed |
 
 <p align="center"><img src="./assets/divider.svg" width="80%" alt="divider" /></p>
 
